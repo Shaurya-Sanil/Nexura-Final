@@ -2,8 +2,7 @@ const adImages = [
     'images/brands.jpg',
     'images/brands-2.jpg',
     'images/brands-3.jpg',
-    'images/brands-4.jpg',
-    'images/brand-ad-5.jpg'
+    'images/brands-4.jpg'
 ];
 
 let currentIndex = 0;
